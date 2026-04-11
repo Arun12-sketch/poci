@@ -5,33 +5,6 @@ A beginner-friendly full-stack freelance marketplace with:
 - **Backend:** Node.js + Express + JWT + Role-based auth
 - **Database:** MongoDB + Mongoose
 
-## Project Structure
-
-```text
-freelance-marketplace/
-  backend/
-    src/
-      config/
-      controllers/
-      middleware/
-      models/
-      routes/
-      app.js
-      server.js
-    .env.example
-    package.json
-  frontend/
-    public/
-    src/
-      api/
-      components/
-      context/
-      pages/
-      App.js
-      index.js
-    .env.example
-    package.json
-```
 
 ## Features
 
